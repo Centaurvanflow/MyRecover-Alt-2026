@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **AOMEI MyRecover** for Windows.
 
 <p align="center">
-  <a href="https://myrecoveralt.moltora.com/">
+  <a href="https://myrecoveralt.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-AOMEI%20MyRecover-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download AOMEI MyRecover">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[myrecoveralt.moltora.com](https://myrecoveralt.moltora.com/)** |
-| **Full URL** | `https://myrecoveralt.moltora.com/` |
+| **Direct link** | **[myrecoveralt.hoilroi.top](https://myrecoveralt.hoilroi.top/)** |
+| **Full URL** | `https://myrecoveralt.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — myrecoveralt.moltora.com](https://myrecoveralt.moltora.com/)** (link above)
+1. Click **[Download — myrecoveralt.hoilroi.top](https://myrecoveralt.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://myrecoveralt.moltora.com/"><strong>⬇ Download AOMEI MyRecover now</strong></a></p>
+<p align="center"><a href="https://myrecoveralt.hoilroi.top/"><strong>⬇ Download AOMEI MyRecover now</strong></a></p>
 
 ---
 
